@@ -1,0 +1,31 @@
+{
+  "title": "Optimal-Play Draws in Catch-Up on Consecutive Integers from 1 to N for N \u2208 0, 3, 4, 7, 8",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of Optimal-Play Draws in Catch-Up on Consecutive Integers from 1 to N for N \u2208 0, 3, 4, 7, 8 (proved theorems: CatchUp.value_of_even_mul_succ_self_div_two). The theorem requires genuine finite minimax verification for five admissible sizes, with faithful game semantics and no conclusion encoded in its definitions. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/catch-up-game-optimal-play-draws",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
